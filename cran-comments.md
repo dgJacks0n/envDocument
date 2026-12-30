@@ -1,22 +1,20 @@
 ## Test environments
-Tests were run using rhub::rhub_check()
+Tests were run using rhub::rhub_check() on GitHub
 
-* linux: All R versions on GitHub Actions ubuntu-latest
-* m1-san: All R versions on GitHub Actions macos-15, ASAN + UBSAN on macOS
-* macos-arm64: All R versions on GitHub Actions macos-latest
-* windows: All R versions on GitHub Actions windows-latest
-* ubuntu-next: R version 4.5.1 Patched (2025-08-23 r88798) on Ubuntu 22.04.5 LTS
-* ubuntu-release: R version 4.5.1 (2025-06-13) on Ubuntu 22.04.5 LTS
+* linux: R-* on ubuntu-latest
+* macos-arm64: R-* on macos-latest
+* windows: R-* on windows-latest
 
-Local test: R version 4.2.2 (2022-10-31) on Mac OsX darwin20
+
+Local test: R version 4.6.2 (2026-10-29) on Windows
 
 ## R CMD check results
 There were no ERRORs or WARNINGs 
 
 NOTES
-This is update release 2.4.2.  It provides a new function to get status of the
-renv lockfile if used. It also determines the path and filename of 
-Quarto markdown documents (requires quarto version 1.7 or higher)
+This is update release 2.4.3.  It fixes an issue with incorret paths to Quarto
+documents under Quarto version >= 1.10 and removes the GitHub PAT from the
+output (if present)
 
 ## Reverse Dependency Checks
 From devtools::revdep()

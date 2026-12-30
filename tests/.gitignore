@@ -1,0 +1,3 @@
+# tests/.gitignore
+test_envDocument_quarto_files/*
+testthat/_problems/*
